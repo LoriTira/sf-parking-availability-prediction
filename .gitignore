@@ -1,0 +1,39 @@
+# Large datasets (>5MB) — too large for git
+data/SFMTA_Parking_Meter_Detailed_Revenue_Transactions.csv
+data/final_model_data.csv
+data/block_sampled_transactions.csv
+data/block_hourly_availability.csv
+data/final_processed_data.csv
+data/final_cleaned_data.csv
+data/Parking_Meters.csv
+data/sampled_transactions_2022_2024.csv
+
+# R workspace & unrelated files
+data/.RData
+data/.Rhistory
+.RData
+.Rhistory
+final_project.Rmd
+final_project.nb.html
+data/final_project.Rmd
+data/final_project.nb.html
+
+# OS files
+.DS_Store
+*/.DS_Store
+
+# Backups & one-off scripts
+backup/
+*.py
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated HTML
+*.nb.html
+data/*.nb.html
+
+# PDFs (generated output)
+*.pdf
